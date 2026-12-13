@@ -16,3 +16,9 @@ def run():
 
                     def rest():
                         print(f"{hero_name} відпочиває біля багаття")
+                        run()
+                        fight()
+                        say()
+                        dance()
+                        defend()
+                        rest()
