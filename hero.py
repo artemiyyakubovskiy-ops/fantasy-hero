@@ -7,3 +7,6 @@ def run():
 
         def say():
             print(f"{hero_name} вітає своїх союзників")
+
+            def dance():
+                print(f"{hero_name} виконує переможний танець")
