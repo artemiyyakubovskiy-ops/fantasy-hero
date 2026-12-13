@@ -10,3 +10,6 @@ def run():
 
             def dance():
                 print(f"{hero_name} виконує переможний танець")
+
+                def defend():
+                    print(f"{hero_name} піднімає щит для захисту")
