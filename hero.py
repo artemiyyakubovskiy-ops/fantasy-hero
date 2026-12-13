@@ -13,3 +13,6 @@ def run():
 
                 def defend():
                     print(f"{hero_name} піднімає щит для захисту")
+
+                    def rest():
+                        print(f"{hero_name} відпочиває біля багаття")
